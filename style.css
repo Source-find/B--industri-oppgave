@@ -1,0 +1,116 @@
+*{font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+
+/* Navbar er navigasjonsbaren på toppen, overflow betyr at du begrenser området som fylles.
+For eksempel på navbar background, så begrenser du bakrunnen til området i paddingen.
+Float er hvor innenfor grensen tekst og farge skal ligge. 
+Text align er hvor texten ligger innenfor hele navigasjonsbaren, siden det står center, så gjør det at teksten står akkurat midtstilt horisontalt*/
+
+.navbar 
+{ overflow: hidden;
+    background-color: #468578; }
+  
+.navbar a 
+  { float: left;
+    font-size: 18px;
+    color: white;
+    text-align: center;   
+    padding: 14px 16px;
+    text-decoration: none; }
+  
+/* Dropdown er den menyen som dukker opp når du hoverer over ikonet på navigasjonsbaren. 
+I dette tilfellet gjelder det tjenester på navbaren.*/
+.dropdown 
+  { float: left;
+    overflow: hidden; }
+  
+.dropdown .dropbtn 
+  { font-size: 18px;  
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    margin: 0; }
+  
+/*Navbar hover og dropdown hover er den fargen som dukker opp når du holder musa over ikonet/ teksten i boksen*/
+.navbar a:hover, .dropdown:hover .dropbtn 
+  { background-color: #64baa9; }
+
+/*Dropdown content, er det som er inne i dropdown boksene. 
+Når posisjonen står som "absolute", betyr dette at den ikke påvirker resten av html dokumentet når den blir hoveret over.
+Eksmpelet i denn konteksten er da at om jeg hoverer over tjenester, vil dropdownen vise alternativene uten ekstra bakgrunn, 
+hvis ikke vises ekstra bakgrunn sammen med dropdown.
+Z-index betyr at ting skal "stackes oppå hverandre".*/
+.dropdown-content 
+  { display: none;
+    position: absolute;
+    background-color: #64baa9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; }
+  
+.dropdown-content a 
+  { float: none;
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left; }
+  
+.dropdown-content a:hover 
+  { background-color: #76d9c5; }
+
+.dropdown:hover .dropdown-content 
+  { display: block; }
+
+p,h2,h3 {margin: 16px;}
+
+.container-text
+{ float: left;
+  flex: content;
+  font-weight: bold;
+  padding: 50px;
+  width: 55%;
+  margin: 5px;
+  margin-bottom: 40px;
+  border: 1px solid #468578;
+  border-radius: 10px;
+  box-sizing: border-box; }
+
+.container-image
+{ width: 35%;
+  float: right;
+  margin: 1%;
+  margin-bottom: 40px;
+  margin-left: 30px;
+  margin-right: 40px;
+  border: 1px solid #468578;
+  border-radius: 10px;
+  box-sizing: border-box; }
+
+.navbarbottom 
+ { overflow: hidden;
+   background-color: #468578;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 50px; }
+
+.navbarbottom a 
+ {  float: right;
+    font-size: 16px;
+    color: white;
+    text-align: right;
+    padding: 14px 16px;
+    text-decoration: none; }
+.navbarbottom a:hover
+  { background-color: #64baa9; }
+
+  /* Gjør slik at begge elementene gir full bredde på en mobilskjerm*/
+  @media (max-width: 768px) {
+    .container-text, .container-image {
+        width: 100%;
+        margin-left: 0;
+        margin-right: 0;
+        float: none; } }

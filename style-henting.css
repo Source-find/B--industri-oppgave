@@ -1,0 +1,191 @@
+/* Font styles for hele dokumentet */
+* {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+/* Bakgrunnsfarge */
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+/* Tittel */
+h2 {
+  color: #468578;
+  font-size: 30px;
+  margin: 16px;
+}
+
+/* Tittel til brødtekst */
+h3 {
+  color: #468578;
+  font-size: 25px;
+  margin: 16px;
+}
+
+/* Brødtekst */
+p {
+  margin: 16px;
+}
+
+/* Farge for navigasjonsbar */
+.navi
+{ overflow: hidden;
+    background-color: #468578; 
+  }
+
+/* Farge for teksten til navigasjonsbar på toppen */
+.navi a 
+  { float: left;
+    font-size: 16px;
+    color: white;
+    text-align: center;   
+    padding: 14px 16px;
+    text-decoration: none; 
+  }
+
+/* Farge når du muser over navigasjons baren */
+.navi a:hover, .dropdown:hover .dropbtn 
+  { background-color: #64baa9; 
+  }
+
+/* Passer på å holde dropdown menyen gjemt når du ikke bruker den */
+.dropdown 
+  { float: left;
+    overflow: hidden; 
+  }
+
+/* Teksten til dropdown menyen */
+.dropdown .dropbtn 
+  { font-size: 16px;  
+    border: none;
+    outline: none;
+    color: white;
+    padding: 14px 16px;
+    background-color: inherit;
+    font-family: inherit;
+    margin: 0; 
+}
+  
+/* Selve dropdown menyen sin configurasjoner */
+.dropdown-content 
+  { display: none;
+    position: absolute;
+    background-color: #64baa9;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1; 
+}
+
+/* Teksten til drop down menyene */
+.dropdown-content a 
+  { float: none;
+    color: white;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    text-align: left; 
+}
+  
+/* Når du muser over i drop down meny */
+.dropdown-content a:hover 
+  { background-color: #76d9c5; 
+}
+ 
+/* Dette får dropdownen til å vise */
+.dropdown:hover .dropdown-content 
+  { display: block; 
+}
+
+/* Konfigurasjon for navigasjonsbar på botten av nettsiden */
+.navibot 
+ { overflow: hidden;
+   background-color: #468578;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+  height: 50px; 
+}
+
+/* Konfigurasjon for teksten til navigasjonsbaren på botten */
+.navibot a 
+ {  float: right;
+    font-size: 16px;
+    color: white;
+    text-align: right;
+    padding: 14px 16px;
+    text-decoration: none; 
+}
+
+/* Farge som kommer når du hoverer over */
+.navibot a:hover
+  { background-color: #64baa9; 
+}
+
+/* Rektangelen rundt produktene */
+.produkt-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Funksjonene til produktet */
+.produkt {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid #468578;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Bilde til produktet */
+.produkt img {
+    max-width: 150px;
+    margin-right: 20px;
+}
+
+/* Passer på at nettsiden er fleksibel og ser ordntleg ut på laverer oppløsninger */
+.produkt-info {
+    flex-grow: 1;
+}
+
+/* Navnet til produketet */
+.produkt-tittel {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Pris */
+.price {
+    color: green;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Gamle prisen line-through er brukt for å stryke over den! */
+.old-price {
+    text-decoration: line-through;
+    color: #ff0303;
+}
+
+/* Passer på at det er mellomrom immellom teksten */
+.produkt-footer {
+    margin-top: 10px;
+}
+
+/* Stjerne rating */
+.rating {
+    color: gold;
+    font-size: 14px;
+}
+
+/* Kor mange me har på lager */
+.in-stock {
+    color: #76d9c5;
+    font-weight: bold;
+}
+
+/* kor mye du sparer på salget */
+.save-label {
+    color: green;
+    font-weight: bold;
+}
